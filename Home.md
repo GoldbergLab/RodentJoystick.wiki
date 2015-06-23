@@ -22,3 +22,16 @@ stats = xy_getstats(jstruct) processes the jstruct and returns a structure with 
 ### doAllpp
 doAllpp(x) takes a directory and performs both steps (and additional analysis), saving the jstruct, stats, and other important structs in the same directory
 After this step is executed, any number of Post Processing routines can be called.
+
+##Analysis Scripts
+### np_js_distribution
+plots the nosepoke joystick onset distribution
+### np_post_distribution
+plots the nosepoke post touch onset distribution
+### holdtime_firstcontact_distribution
+computes and plots the holdtime distribution under a certain threshold, looking at the longest time within a single contact
+###activity_heat_map
+heat map of joystick position during valid trajectories
+###velocity_heat_map
+heat map of trajectory velocities using median
+###velocity_heat_
