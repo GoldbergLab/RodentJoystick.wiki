@@ -1,9 +1,10 @@
 #Data Analysis Scripts
-## np_js_distribution		
+##make_plots
+### np_js_distribution		
 plots the nosepoke joystick onset distribution		
-## np_post_distribution		
+### np_post_distribution		
 plots the nosepoke post touch onset distribution		
-## holdtime_firstcontact_distribution		
+### holdtime_firstcontact_distribution		
 computes and plots the holdtime distribution under a certain threshold, looking at the longest time within a single contact
 ##activity_summary_heat_maps	
 ###activity_heat_map		
