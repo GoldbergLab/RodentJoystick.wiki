@@ -8,7 +8,7 @@ This section describes the general process for using the scripts from the reposi
 
 ## Post Processing Pipeline
 
-Raw .dat files   --ppscript-->   combined .mat files   --xy_makestruct-->   jstruct   --xy_getstats-->   stats\n
+Raw .dat files  _--ppscript-->_   combined .mat files   _--xy_makestruct-->_   jstruct _--xy_getstats-->_   stats\n
 
 ### ppscript
 ppscript(x) processes all the individual .dat files and combines them into .mat files, placing them into a subdirectory comb in dir x. These combined .mat files represent a single "bout" of data collection. 
