@@ -1,2 +1,2 @@
-### [Data Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki#data-analysis)
+### [Data Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis#data-analysis-scripts)
 ### [Guidelines for New Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki#data-analysis)
