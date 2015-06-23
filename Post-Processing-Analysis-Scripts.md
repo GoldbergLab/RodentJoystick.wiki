@@ -6,7 +6,9 @@ plots the nosepoke joystick onset distribution
 plots the nosepoke post touch onset distribution		
 ### holdtime_firstcontact_distribution		
 computes and plots the holdtime distribution under a certain threshold, looking at the longest time within a single contact
-##activity_summary_heat_maps	
+##Activity Heat Maps
+###activity_summary_heat_maps
+performs all of the analysis listed below on a single figure
 ###activity_heat_map		
 heat map of joystick position during valid trajectories		
 ###velocity_heat_map		
@@ -21,6 +23,13 @@ heat map of trajectory acceleration variation at each point in (x,y) space using
 heat map of tangential trajectory acceleration at each point in (x,y) space using median as a measure.
 ###get_vel_accel_distr
 returns all information required for the above distributions/plots (data only)
+
+##Trajectory analysis
+###multi_trajectory_analysis
+generates trajectory analysis of magnitude of several days on one set of plots
+###trajectory_analysis
+
+
 
 
 
