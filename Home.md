@@ -23,4 +23,4 @@ stats = xy_getstats(jstruct) processes the jstruct and returns a structure with 
 doAllpp(x) takes a directory and performs both steps (and additional analysis), saving the jstruct, stats, and other important structs in the same directory
 After this step is executed, any number of Post Processing routines can be called.
 
-## [Post Processing Analysis](https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis-Scripts)
+## [Post Processing Analysis](https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis)
