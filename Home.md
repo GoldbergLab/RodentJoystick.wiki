@@ -1,5 +1,5 @@
 Welcome to the RodentJoystick wiki!
-# Overview
+# Data Analysis
 This section describes the general process for using the scripts from the repository. For more information, check the specific file documentation.
 
 ## Post Processing Pipeline
