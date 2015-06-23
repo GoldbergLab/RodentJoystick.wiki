@@ -2,13 +2,16 @@ Welcome to the RodentJoystick wiki!
 # Overview
 This section describes the general process for using the scripts from the repository. For more information, check the specific file documentation.\n\n
 
-Post Processing Pipeline\n
+Post Processing Pipeline
+
 Raw .dat files   --ppscript-->   combined .mat files   --xy_makestruct-->   jstruct   --xy_getstats-->   stats\n
 
-ppscript\n
+ppscript
+
 ppscript(x) processes all the individual .dat files and combines them into .mat files, placing them into a subdirectory comb in dir x. These combined .mat files represent a single "bout" of data collection. 
 
 xy_makestruct
+
 After this step is executed, xy_makestruct(x/comb) takes all the combined matlab files and creates a single struct summarizing all the data (called jstruct).
 
 xy_getstats
