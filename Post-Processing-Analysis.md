@@ -24,11 +24,22 @@ heat map of tangential trajectory acceleration at each point in (x,y) space usin
 ###get_vel_accel_distr
 returns all information required for the above distributions/plots (data only)
 
-##Trajectory analysis
-###multi_trajectory_analysis
-generates trajectory analysis of magnitude of several days on one set of plots
+##Trajectory Analysis
 ###trajectory_analysis
+bins trajectories by hold time and then computes percentiles of trajectory distance at each time point
+###multi_trajectory_analysis
+calls trajectory_analysis of magnitude of several days on one set of plots
 
+##Time Distributions
+###hold_time_distr
+plots distribution of hold times using js onset to js offset as measure of hold times
+###rewarded_time_distr
+plots distribution of rewarded hold times
+### rewardrate_distr
+plots distribution of reward rate by time interval
+### joystick_to_reward_distr
+plots distribution of joystick touch onset to reward distribution
+### 
 
 
 
