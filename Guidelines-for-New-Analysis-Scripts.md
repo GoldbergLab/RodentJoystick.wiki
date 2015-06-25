@@ -5,7 +5,8 @@
 
 ## How to add an analysis function to pp_gui.
 The following three functions must be changed in order for pp_gui to support the new script: plot_all_days, load_arguments, populate_function_list. However, each of these only requires a few lines. 
-1. **populate_function_list:** add a string title for the plot to the cell array function_list
+
+*1. **populate_function_list:** add a string title for the plot to the cell array function_list
 EX: 'Acceleration Heat 
 'Acceleration Variation Heat';
 'My New Function';
