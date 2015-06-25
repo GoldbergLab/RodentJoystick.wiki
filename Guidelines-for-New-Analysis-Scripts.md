@@ -23,10 +23,10 @@ elseif strcmp(plotname, 'Hold Time Distribution (Trajectories)')
     arg2label = 'End Time'; %what time range to plot
 elseif strcmp(plotname, 'My New Function')
     arg1 = '5';
-    arg1label = 'MyArg'; %my argument```
-`elseif strcmp(plotname, 'Rewarded Hold Time Distribution')`
-    `arg1 = '50'; `
-    `arg1label = 'Interv'; %Histogram interval (ms)`
-    `arg2 = '1500'; `
-    `arg2label = 'End Time'; %what time range to plot`
+    arg1label = 'MyArg'; %my argument
+elseif strcmp(plotname, 'Rewarded Hold Time Distribution')
+    arg1 = '50'; 
+    arg1label = 'Interv'; %Histogram interval (ms)
+    arg2 = '1500';
+    arg2label = 'End Time'; %what time range to plot```
 
