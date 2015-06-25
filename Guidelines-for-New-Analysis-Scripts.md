@@ -39,7 +39,7 @@ Here's what's available within the block:
 
 `arg1, arg2, arg3` :: arg1, arg2, arg3 are strings representing user input to the argument slots. The caller has to convert them to numbers if desired (using str2num). Be careful about attempting to convert argument slots that were not changed in load_arguments.
 
-`axes(axnum)` :: this is the available axes for the function to plot on. While technically one can plot on multiple axes using this method, be careful since this can mess up orderings/plotting if not careful.
+`axes(axnum)` :: this is the available axes for the function to plot on. While technically one can plot on multiple axes using this method, be careful since this can mess up orderings/plotting.
 Like before, it is important that the string to be matched to is the exact same as the ones entered in load_arguments and populate_function_list.
 EX:
 ```matlab
