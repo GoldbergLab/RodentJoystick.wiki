@@ -1,12 +1,12 @@
 Welcome to the RodentJoystick wiki! This wiki contains information about both joystick creation, maintenance, and data analysis.
-# Building a Joystick
+##Building a Joystick
 
-#Running the System
+##Running the System
 
-# Data Analysis
+##Data Analysis
 This section describes the general process for using the scripts from the repository. For more information, check the specific file documentation.
 
-## Post Processing Pipeline
+### Post Processing Pipeline
 
 Raw .dat files  _--ppscript-->_   combined .mat files   _--xy_makestruct-->_   jstruct _--xy_getstats-->_ stats
 
@@ -23,4 +23,4 @@ stats = xy_getstats(jstruct) processes the jstruct and returns a structure with 
 doAllpp(x) takes a directory and performs both steps (and additional analysis), saving the jstruct, stats, and other important structs in the same directory
 After this step is executed, any number of Post Processing routines can be called.
 
-## [Post Processing Analysis](https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis)
+### [Post Processing Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis)
