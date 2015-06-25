@@ -1,5 +1,5 @@
 ## Tips for writing new analysis scripts (for the GUI and to interact with other functions)
-* **To work with the GUI, an analysis script must take the following arguments: dirlist, ax.** dirlist is a struct representation of a list of directories. ax is a handle to an axes - the script can generate its own axes if ax is empty. Combineflag is a 1/0 indicator of whether multiple days should be selected. It is optional, but the gui supports it.
+* **To work with the GUI, an analysis script must take the following arguments: dirlist and ax.** dirlist is a struct representation of a list of directories. ax is a handle to an axes - the script can generate its own axes if ax is empty. combineflag is a 1/0 indicator of whether multiple days should be selected. It is optional, but the gui supports it.
 * **Limit the script to one axes** unless multiple axes are unavoidable (like trajectory_analysis). If the script generates multiple plots, but ones that are not inherently linked (like activity_summary_heat_maps), break the function into modular pieces that can be called individually.
 * **If the above requirement seems arbitrary, consider splitting up data generation/analysis and plotting.** See the interactions for activity/velocity/acceleration heat maps to explain this better.
 
