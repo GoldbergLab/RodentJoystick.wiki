@@ -24,4 +24,4 @@ doAllpp(x) takes a directory and performs both steps (and additional analysis), 
 After this step is executed, any number of Post Processing routines can be called.
 
 ### [Post Processing Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis)
-### [Guidelines for New Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis)
+### [Guidelines for New Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Guidelines-for-New-Analysis-Scripts)
