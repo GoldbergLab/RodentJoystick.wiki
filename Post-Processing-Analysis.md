@@ -1,6 +1,6 @@
 #Data Analysis Scripts
 ###Utilities
-* **rdir:** returns a list of files or directories (supports arbitrary file matching - ex: rdir([pwd, '/*/*]);
+* **rdir:** returns a list of files or directories (supports arbitrary file matching - ex: rdir([pwd, '\*\*']);
 * **draw_heat_map:** draws a heat map, supporting options for logarithmic mapping and color percentiles.
 * **hist2d:** computes a 2d histogram from 2 dimensional data.
 ###make_plots
