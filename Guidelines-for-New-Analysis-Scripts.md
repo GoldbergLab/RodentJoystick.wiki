@@ -32,6 +32,7 @@ elseif strcmp(plotname, 'Rewarded Hold Time Distribution')
 
 3. plot_all_days: This file is where the actual plotting happens. Here you parse the given arguments and plot the function onto ax:
 Here's what's available within the block: 
+
 ***
 combineflag :: 1/0 flag indicating whether the
 
