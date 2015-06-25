@@ -1,10 +1,10 @@
 #Data Analysis Scripts
-##make_plots
+###make_plots
 * **np_js_distribution:** plots the nosepoke joystick onset distribution		
 * **np_post_distribution:** plots the nosepoke post touch onset distribution		
 * **holdtime_firstcontact_ditribution:** computes and plots the holdtime distribution under a certain threshold, looking at the longest time within a single contact
 
-##Activity Heat Maps
+###Activity Heat Maps
 * **activity_summary_heat_maps:** performs all of the analysis listed below on a single figure
 * **activity_heat_map:** heat map of joystick position during valid trajectories		
 * **velocity_heat_map:** heat map of trajectory velocities using median	
@@ -16,11 +16,11 @@ heat map of tangential trajectory acceleration at each point in (x,y) space usin
 * **get_vel_accel_distr:** 
 returns all information required for the above distributions/plots (data only)
 
-##Trajectory Analysis
+###Trajectory Analysis
 * **trajectory_analysis:** bins trajectories by hold time and then computes percentiles of trajectory distance at each time point
 * **multi_trajectory_analysis:** calls trajectory_analysis of magnitude of several days on one set of plots
 
-##Time Distributions
+###Time Distributions
 * **hold_time_distr:** plots distribution of hold times using js onset to js offset as measure of hold times
 * **rewarded_time_distr:** plots distribution of rewarded hold times
 * **rewardrate_distr:** plots distribution of reward rate by time interval
