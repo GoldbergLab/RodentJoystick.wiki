@@ -1,4 +1,6 @@
 #Data Analysis Scripts
+###Utilities
+
 ###make_plots
 * **np_js_distribution:** plots the nosepoke joystick onset distribution		
 * **np_post_distribution:** plots the nosepoke post touch onset distribution		
