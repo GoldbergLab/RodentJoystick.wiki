@@ -4,7 +4,7 @@
 * **If the above requirement seems arbitrary, consider splitting up data generation/analysis and plotting.** See the interactions for activity/velocity/acceleration heat maps to explain this better.
 
 ## How to add an analysis function to pp_gui.
-The following three functions must be changed in order for pp_gui to support the new script: plot_all_days, load_arguments, populate_function_list. However, each of these only requires a few lines. populate_function_list simply generates the list of functions/options to select from the drop down menus. load_arguments prepares the appropriate argument slots in the window.
+The following three functions must be changed in order for pp_gui to support the new script: plot_all_days, load_arguments, populate_function_list. However, each of these only requires a few lines. `populate_function_list` simply generates the list of functions/options to select from the drop down menus. `load_arguments` prepares the appropriate argument slots in the window. `plot_all_days` does the actual plotting.
 
 * **populate_function_list:** add a string title for the plot to the cell array function_list
 EX: 'Acceleration Heat 
