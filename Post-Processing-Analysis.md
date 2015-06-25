@@ -25,10 +25,8 @@ heat map of tangential trajectory acceleration at each point in (x,y) space usin
 returns all information required for the above distributions/plots (data only)
 
 ##Trajectory Analysis
-###trajectory_analysis
-bins trajectories by hold time and then computes percentiles of trajectory distance at each time point
-###multi_trajectory_analysis
-calls trajectory_analysis of magnitude of several days on one set of plots
+* **trajectory_analysis:** bins trajectories by hold time and then computes percentiles of trajectory distance at each time point
+* **multi_trajectory_analysis:** calls trajectory_analysis of magnitude of several days on one set of plots
 
 ##Time Distributions
 * **hold_time_distr:** plots distribution of hold times using js onset to js offset as measure of hold times
