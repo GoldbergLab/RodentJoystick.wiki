@@ -31,15 +31,10 @@ bins trajectories by hold time and then computes percentiles of trajectory dista
 calls trajectory_analysis of magnitude of several days on one set of plots
 
 ##Time Distributions
-###hold_time_distr
-plots distribution of hold times using js onset to js offset as measure of hold times
-###rewarded_time_distr
-plots distribution of rewarded hold times
-### rewardrate_distr
-plots distribution of reward rate by time interval
-### joystick_to_reward_distr
-plots distribution of joystick touch onset to reward distribution
-### 
+* **hold_time_distr:** plots distribution of hold times using js onset to js offset as measure of hold times
+* **rewarded_time_distr:** plots distribution of rewarded hold times
+* **rewardrate_distr:** plots distribution of reward rate by time interval
+* **joystick_to_reward_distr:** plots distribution of joystick touch onset to reward distribution
 
 
 
