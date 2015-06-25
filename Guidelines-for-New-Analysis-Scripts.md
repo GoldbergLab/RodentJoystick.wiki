@@ -30,3 +30,17 @@ elseif strcmp(plotname, 'Rewarded Hold Time Distribution')
     arg2label = 'End Time'; %what time range to plot
 ```
 
+3. plot_all_days: This file is where the actual plotting happens. Here you parse the given arguments and plot the function onto ax:
+Here's what's available within the block: 
+***
+combineflag :: 1/0 flag indicating whether the
+
+```matlab
+strcmp(plotname, 'Nosepoke Joystick Onset Distribution')
+    arg1 = str2num(arg1);
+    np_js_distribution(dirlist, arg1, combineflag, 1, axes(axnum));
+elseif strcmp(plotname, 'Nosepoke Post Onset Distribution')
+    arg1 = str2num(arg1);
+    np_post_distribution(dirlist, arg1, combineflag, 1, axes(axnum));
+elseif strcmp(plotname, 'Hold Length Distribution (Max)')
+```
