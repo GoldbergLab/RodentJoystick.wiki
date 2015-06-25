@@ -14,7 +14,9 @@
 * **acceltan_heat_map:**
 heat map of tangential trajectory acceleration at each point in (x,y) space using median as a measure.
 * **get_vel_accel_distr:** 
-returns all information required for the above distributions/plots (data only)
+loads information required for the above distributions/plots assuming that they have been saved to appropriate directories (data only). also combines data when appropriate rather than compute from scratch.
+* **compute_vel_accel_distr:** 
+computes all information required for the above distributions/plots (data only) - can be very slow. does it separately for each day.
 
 ###Trajectory Analysis
 * **trajectory_analysis:** bins trajectories by hold time and then computes percentiles of trajectory distance at each time point
