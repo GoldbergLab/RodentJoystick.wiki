@@ -29,7 +29,7 @@ computes all information required for the above distributions/plots (data only) 
 * **joystick_to_reward_distr:** plots distribution of joystick touch onset to reward distribution
 
 #Post Processing GUI
-The post processing GUI (pp_gui) is a tool to visualize multiple plots and look at data analysis. It allows selection of multiple different days and allows selection of any combination of plots. The process for making a new function and adding it is described in the section [Guidelines for New Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis#data-analysis-scripts)
+The post processing GUI (pp_gui) is a tool to visualize multiple plots and look at data analysis. It allows selection of multiple different days and allows selection of any combination of plots. The process for making a new function and adding it is described on the page [Guidelines for New Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Guidelines-for-New-Analysis-Scripts)
 
 
 
