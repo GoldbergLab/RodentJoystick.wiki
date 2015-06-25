@@ -1,5 +1,2 @@
 ## [Data Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis#data-analysis-scripts)
-###[make_plots] (https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis#make_plots)
-###[Activity Heat Maps] (https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis#activity-heat-maps)
-###[Trajectory Analysis] (https://github.com/GoldbergLab/RodentJoystick/wiki/Post-Processing-Analysis#trajectory-analysis)
 ## [Guidelines for New Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki#data-analysis)
