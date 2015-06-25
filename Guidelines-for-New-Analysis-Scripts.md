@@ -13,7 +13,8 @@ EX: 'Acceleration Heat
 'Angle Distribution (Linear)';
 
 2. load_arguments: add an elseif block for the response when the function is selected. It is important that the text in the elseif block exactly matches the entered string in populate_function_list. Update arg1, arg2, arg3, arg1label, arg2label, arg3label as needed, setting them to strings, not numbers. arg1, arg2, arg3 are the default arguments, and are required. It is not necessary to set unused arguments/labels. It should be noted that argument labels have a limit of just 8 characters before becoming truncated. It's also recommended that these arguments are explained to avoid confusion later.
-EX:```matlab
+EX:
+```matlab
 elseif strcmp(plotname, 'Hold Time Distribution (Trajectories)')
     arg1 = '20'; 
     arg1label = 'Interv'; %Histogram interval (ms)
