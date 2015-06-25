@@ -1,5 +1,5 @@
 ## Tips for writing new analysis scripts (for the GUI and to interact with other functions)
-* **To work with the GUI, an analysis script must take the following arguments: dirlist and ax.** dirlist is a struct representation of a list of directories. ax is a handle to an axes - the script can generate its own axes if ax is empty. combineflag is a 1/0 indicator of whether multiple days should be selected. It is optional, but the gui supports it.
+* **To work with the GUI, an analysis script must take the following arguments: `dirlist` and `ax`.** dirlist is a struct representation of a list of directories. ax is a handle to an axes - the script can generate its own axes if ax is empty. combineflag is a 1/0 indicator of whether multiple days should be selected. It is optional, but the gui supports it.
 * **Limit the script to one axes** unless multiple axes are unavoidable (like trajectory_analysis). If the script generates multiple plots, but ones that are not inherently linked (like activity_summary_heat_maps), break the function into modular pieces that can be called individually.
 * **If the above requirement seems arbitrary, consider splitting up data generation/analysis and plotting.** See the interactions for activity/velocity/acceleration heat maps to explain this better.
 
@@ -33,13 +33,13 @@ elseif strcmp(plotname, 'Rewarded Hold Time Distribution')
 * **plot_all_days:** This file is where the actual plotting happens. Here you parse the given arguments and plot the function onto ax:
 Here's what's available within the block: 
 
-combineflag :: 1/0 flag indicating whether the days should be combined.
+`combineflag` :: 1/0 flag indicating whether the days should be combined.
 
-dirlist :: list of directories to be plotted (conversion into jstructs/stats can be handled by calling load_jstructs or load_stats).
+`dirlist` :: list of directories to be plotted (conversion into jstructs/stats can be handled by calling load_jstructs or load_stats).
 
-arg1, arg2, arg3 :: arg1, arg2, arg3 are strings representing user input to the argument slots. The caller has to convert them to numbers if desired (using str2num). Be careful about attempting to convert argument slots that were not changed in load_arguments.
+`arg1, arg2, arg3` :: arg1, arg2, arg3 are strings representing user input to the argument slots. The caller has to convert them to numbers if desired (using str2num). Be careful about attempting to convert argument slots that were not changed in load_arguments.
 
-axes(axnum) :: this is the available axes for the function to plot on. While technically one can plot on multiple axes using this method, be careful since this can mess up orderings/plotting if not careful.
+`axes(axnum)` :: this is the available axes for the function to plot on. While technically one can plot on multiple axes using this method, be careful since this can mess up orderings/plotting if not careful.
 Like before, it is important that the string to be matched to is the exact same as the ones entered in load_arguments and populate_function_list.
 EX:
 ```matlab
