@@ -4,6 +4,7 @@
 * **np_post_distribution:** plots the nosepoke post touch onset distribution		
 * **holdtime_firstcontact_ditribution:** computes and plots the holdtime distribution under a certain threshold, looking at the longest time within a single contact
 
+##Activity Heat Maps
 * **activity_summary_heat_maps:** performs all of the analysis listed below on a single figure
 * **activity_heat_map:** heat map of joystick position during valid trajectories		
 * **velocity_heat_map:** heat map of trajectory velocities using median	
