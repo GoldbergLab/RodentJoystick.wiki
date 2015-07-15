@@ -13,8 +13,8 @@ stats = xy_getstats(jstruct) processes the jstruct and returns a structure with 
 * **doAllpp:**
 doAllpp(x) takes a directory and performs both steps (and additional analysis), saving the jstruct, stats, and other important structs in the same directory
 After this step is executed, any number of Post Processing routines can be called.
-#Data Analysis Scripts
 
+#Data Analysis Scripts
 ###Utilities
 * **rdir:** returns a list of files or directories (supports arbitrary file matching - ex: rdir([pwd, '\*']);
 * **draw_heat_map:** draws a heat map, supporting options for logarithmic mapping and color percentiles.
