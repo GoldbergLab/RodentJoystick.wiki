@@ -1,3 +1,9 @@
+#File Organization
+Each experiment is organized as follows:
+expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy
+The last folder is the date of data collection. 
+Before post processing, the folder will only contain .dat files, with each file containing
+
 #Post Processing Pipeline
 Raw .dat files  _--ppscript-->_   combined .mat files   _--xy_makestruct-->_   jstruct _--xy_getstats-->_ stats
 
