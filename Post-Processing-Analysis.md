@@ -6,11 +6,14 @@ Each experiment is organized as follows:
 The last folder is the date of data collection. 
 Before post processing, the folder will only contain .dat files. After processing, that folder will contain processed data as well the combined matlab files in the directory:
 
-````expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy\comb````
+````
+expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy\comb
+````
 
 The files 
-`expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy\jstruct.mat`
-`expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy\stats.mat`
+````expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy\jstruct.mat
+expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy\stats.mat
+````
 are also in the directory now.
 
 Contingency information is accessible through the folder name, but to allow communication between MATLAB and Labview, we keep separate text files as well.
