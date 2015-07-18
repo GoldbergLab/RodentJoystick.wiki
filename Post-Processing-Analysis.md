@@ -1,8 +1,36 @@
 #File Organization
 Each experiment is organized as follows:
-expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy
+`expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy`
 The last folder is the date of data collection. 
-Before post processing, the folder will only contain .dat files, with each file containing
+Before post processing, the folder will only contain .dat files. After processing, that folder will contain processed data as well the combined matlab files in the directory:
+`expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy\comb`
+The files 
+`expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy\jstruct.mat`
+`expt_dir\Box_i\C_<contingency_code>\mm_dd_yyyy\stats.mat`
+are also in the directory now.
+
+Contingency information is accessible through the folder name, but to allow communication between MATLAB and Labview, we keep separate text files as well.
+Contingency information for each box is stored as follows:
+`expt_dir\Box_i\contingency.txt`
+`expt_dir\Box_i\ArchivedContingencies\contingency_mm_dd_yyyy_HH_MM.txt`
+ArchivedContingencies stores the old text files, adding a timestamp of when they were changed - so a contingency ran from the timestamp of the previous archived text file, to its timestamp. It isn't necessary usually to access this folder except for debugging. The contingency code in the contingency folder name allows indexing days by contingency more efficiently than determining the current contingency based on time stamps.
+
+Each contingency file has the format:
+Box Num <number>
+Out Threshold <number>
+Hold Duration <number>
+Hold Threshold <number>
+Min Angle <number>
+Max Angle <number>
+
+Each item is separated by a space. MATLAB writes Box number as a double. 
+Hold Threshold is actually Center Hold Threshold and Out Threshold is the same as Threshold (the one that starts at 1 at the beginning of the training protocol). MATLAB parsing is much easier if you have the exact same of words for each description. 
+
+Currently automation only works for “Hold Threshold”/“Center Hold Threshold,” but it shouldn’t be hard to add updates for the other ones since the overall procedure is the same.
+
+
+
+
 
 #Post Processing Pipeline
 Raw .dat files  _--ppscript-->_   combined .mat files   _--xy_makestruct-->_   jstruct _--xy_getstats-->_ stats
@@ -61,6 +89,5 @@ computes all information required for the above distributions/plots (data only) 
 
 #Post Processing GUI
 The post processing GUI (pp_gui) is a tool to visualize multiple plots and look at data analysis. It allows selection of multiple different days and allows selection of any combination of plots. The process for making a new function and adding it is described on the page [Guidelines for New Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Guidelines-for-New-Analysis-Scripts)
-
 
 
