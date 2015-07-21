@@ -4,7 +4,7 @@ Each experiment is organized as follows:
 ```
 expt_dir\Box_i\
 ```
-Prior to post processing, the structure for data looks like following:
+Prior to post processing, data is organized as follows:
 ```
 expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\*.dat
 ```
@@ -32,16 +32,16 @@ expt_dir\Box_2\072515_1_50_100_-180_180\072515\*.dat
 ```
 Note that after grouping by contingency, each day is two levels down from the Box directory, not one. Secondly, contingency grouping still preserves chronological order, and doesn't group days that are the same contingency if they are separated by another contingency.
 The last folder is the date of data collection. 
-Before post processing, the folder will only contain .dat files. After processing, that folder will contain processed data as well the combined matlab files in the directory:
+Before post processing, the folder will only contain .dat files. After processing, that folder will contain processed data as well the combined MATLAB .mat data files in the directory:
 
 ```
-expt_dir\Box_i\C_<contingency_code>\mmddyy\comb
+expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\mmddyy\comb\*.dat
 ```
 
 The files 
 ```
-expt_dir\Box_i\C_<contingency_code>\mmddyy\jstruct.mat
-expt_dir\Box_i\C_<contingency_code>\mmddyy\stats.mat
+expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\mmddyy\jstruct.mat
+expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\mmddyy\stats.mat
 ```
 are also in the directory now.
 
