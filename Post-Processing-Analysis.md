@@ -1,19 +1,25 @@
 #File Organization
 
 Each experiment is organized as follows:
-`expt_dir\Box_i\ddmmyy_<contingency_code>\ddmmyy`
+```
+expt_dir\Box_i\
+```
+Prior to post processing, the structure for data looks like following:
+```
+expt_dir\Box_i\mmddyy
+```
 
 The last folder is the date of data collection. 
 Before post processing, the folder will only contain .dat files. After processing, that folder will contain processed data as well the combined matlab files in the directory:
 
 ```
-expt_dir\Box_i\C_<contingency_code>\ddmmyy\comb
+expt_dir\Box_i\C_<contingency_code>\mmddyy\comb
 ```
 
 The files 
 ```
-expt_dir\Box_i\C_<contingency_code>\ddmmyy\jstruct.mat
-expt_dir\Box_i\C_<contingency_code>\ddmmyy\stats.mat
+expt_dir\Box_i\C_<contingency_code>\mmddyy\jstruct.mat
+expt_dir\Box_i\C_<contingency_code>\mmddyy\stats.mat
 ```
 are also in the directory now.
 
@@ -21,7 +27,7 @@ Contingency information is accessible through the folder name, but to allow comm
 Contingency information for each box is stored as follows:
 ```
 expt_dir\Box_i\contingency.txt
-expt_dir\Box_i\ArchivedContingencies\contingency_ddmmyy_HHMM.txt
+expt_dir\Box_i\ArchivedContingencies\contingency_mmddyy_HHMM.txt
 ```
 ArchivedContingencies stores the old text files, adding a timestamp of when they were changed - so a contingency ran from the timestamp of the previous archived text file, to its timestamp. It isn't necessary usually to access this folder except for debugging. The contingency code in the contingency folder name allows indexing days by contingency more efficiently than determining the current contingency based on time stamps.
 
