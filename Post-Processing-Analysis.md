@@ -9,7 +9,11 @@ Prior to post processing, the structure for data looks like following:
 expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\*.dat
 ```
 All raw data files are placed in a directory that contains date and contingency information by Labview.
-One of the first steps in post processing is to combine multiple sequential days of the same contingency:
+One of the first steps in post processing is to combine multiple sequential days of the same contingency. After this is done, the organization looks like:
+```
+expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\mmddyy\*.dat
+```
+The first date is the date the contingency began, and the second date folder is organization by day.
 For example, suppose we have the following data from a few days:
 ```
 expt_dir\Box_2\072115_1_50_100_-180_180\*.dat
