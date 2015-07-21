@@ -70,16 +70,12 @@ Max Angle <number>
 ```
 
 Each item is separated by a space. MATLAB writes Box number as a double. 
-Hold Threshold is actually Center Hold Threshold and Out Threshold is the same as Threshold (the one that starts at 1 at the beginning of the training protocol). MATLAB parsing is much easier if you have the exact same of words for each description. 
-
-Currently automation only works for “Hold Threshold”/“Center Hold Threshold,” but it shouldn’t be hard to add updates for the other ones since the overall procedure is the same.
-
-
+Hold Threshold is actually Center Hold Threshold and Out Threshold is the same as Threshold (the one that starts at 1 at the beginning of the training protocol). MATLAB parsing is much easier with the exact same number of words for each description. 
 
 
 
 #Post Processing Pipeline
-Raw .dat files  _--ppscript-->_   combined .mat files   _--xy_makestruct-->_   jstruct _--xy_getstats-->_ stats
+Raw .dat files in contingency-date folders _--combine_contingency-->_ data in date folders in contingency folders _--ppscript-->_   combined .mat files   _--xy_makestruct-->_   jstruct _--xy_getstats-->_ stats
 
 * **ppscript:**
 ppscript(x) processes all the individual .dat files and combines them into .mat files, placing them into a subdirectory comb in dir x. These combined .mat files represent a single "bout" of data collection. 
