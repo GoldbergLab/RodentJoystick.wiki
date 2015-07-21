@@ -6,9 +6,27 @@ expt_dir\Box_i\
 ```
 Prior to post processing, the structure for data looks like following:
 ```
-expt_dir\Box_i\mmddyy
+expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\*.dat
 ```
-
+All raw data files are placed in a directory that contains date and contingency information by Labview.
+One of the first steps in post processing is to combine multiple sequential days of the same contingency:
+For example, suppose we have the following data from a few days:
+```
+expt_dir\Box_2\072115_1_50_100_-180_180\*.dat
+expt_dir\Box_2\072215_1_50_100_-180_180\*.dat
+expt_dir\Box_2\072315_1_50_100_-180_180\*.dat
+expt_dir\Box_2\072415_1_80_100_-180_180\*.dat
+expt_dir\Box_2\072515_1_50_100_-180_180\*.dat
+```
+After the first step of combining contingency information, the organization will look like the following:
+```
+expt_dir\Box_2\072115_1_50_100_-180_180\072115\*.dat
+expt_dir\Box_2\072115_1_50_100_-180_180\072215\*.dat
+expt_dir\Box_2\072115_1_50_100_-180_180\072315\*.dat
+expt_dir\Box_2\072415_1_80_100_-180_180\072415\*.dat
+expt_dir\Box_2\072515_1_50_100_-180_180\072515\*.dat
+```
+Note that after grouping by contingency, each day is two levels down from the Box directory, not one. Secondly, contingency grouping still preserves chronological order, and doesn't group days that are the same contingency if they are separated by another contingency.
 The last folder is the date of data collection. 
 Before post processing, the folder will only contain .dat files. After processing, that folder will contain processed data as well the combined matlab files in the directory:
 
