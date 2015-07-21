@@ -2,16 +2,22 @@
 
 Each experiment is organized as follows:
 ```
-expt_dir\Box_i\
+expt_dir\Box_<i>\
 ```
+
+We use the following format for contingency codes
+```
+<thresh>_<holdtime>_<centerholdthresh>_<minangle>_<maxangle>\*.dat
+```
+and the format `mmddyy` for dates.
 Prior to post processing, data is organized as follows:
 ```
-expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\*.dat
+expt_dir\Box_<i>\<startdate>_<contingencycode>\*.dat
 ```
 All raw data files are placed in a directory that contains date and contingency information by Labview.
 One of the first steps in post processing is to combine multiple sequential days of the same contingency. After this is done, the organization looks like:
 ```
-expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\mmddyy\*.dat
+expt_dir\Box_<i>\<startdate>_<contingencycode>\<date>\*.dat
 ```
 The first date is the date the contingency began, and the second date folder is organization by day.
 For example, suppose we have the following data from a few days:
@@ -35,21 +41,21 @@ The last folder is the date of data collection.
 Before post processing, the folder will only contain .dat files. After processing, that folder will contain processed data as well the combined MATLAB .mat data files in the directory:
 
 ```
-expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\mmddyy\comb\*.dat
+expt_dir\Box_i\<startdate>_<contingencycode>\<date>\comb\*.dat
 ```
 
 The files 
 ```
-expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\mmddyy\jstruct.mat
-expt_dir\Box_i\mmddyy_<hthresh>_<ht>_<cht>_<minangle>_<maxangle>\mmddyy\stats.mat
+expt_dir\Box_i\<startdate>_<contingencycode>\<date>\jstruct.mat
+expt_dir\Box_i\<startdate>_<contingencycode>\<date>\stats.mat
 ```
 are also in the directory now.
 
 Contingency information is accessible through the folder name, but to allow communication between MATLAB and Labview, we keep separate text files as well.
 Contingency information for each box is stored as follows:
 ```
-expt_dir\Box_i\contingency.txt
-expt_dir\Box_i\ArchivedContingencies\contingency_mmddyy_HHMM.txt
+expt_dir\Box_<i>\contingency.txt
+expt_dir\Box_<i>\ArchivedContingencies\contingency_mmddyy_HHMM.txt
 ```
 ArchivedContingencies stores the old text files, adding a timestamp of when they were changed - so a contingency ran from the timestamp of the previous archived text file, to its timestamp. It isn't necessary usually to access this folder except for debugging. The contingency code in the contingency folder name allows indexing days by contingency more efficiently than determining the current contingency based on time stamps.
 
