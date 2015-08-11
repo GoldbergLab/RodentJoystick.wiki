@@ -1,5 +1,5 @@
 Welcome to the RodentJoystick wiki! This wiki contains information about both joystick creation, maintenance, and data analysis.
-###[Experiment Architecture]
+###[Experiment Architecture](https://github.com/GoldbergLab/RodentJoystick/wiki/Experiment-Architecture-and-Hardware)
 ###[Building a Joystick](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit)
 https://sites.google.com/a/cornell.edu/goldberg-js/
 
