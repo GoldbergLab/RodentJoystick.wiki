@@ -1,4 +1,5 @@
 # Construction of Joystick
+https://sites.google.com/a/cornell.edu/goldberg-js/
 # Sensors and Joystick Board
 # Calibration
 1. Set the Radius Voltage to 1 and both centers to 0.
