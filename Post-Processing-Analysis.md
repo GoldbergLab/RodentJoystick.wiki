@@ -41,6 +41,8 @@ expt_dir\Box_2\072515_1_50_100_-180_180\072515\*.dat
 ```
 Note that after grouping by contingency, each day is two levels down from the Box directory, not one. Secondly, contingency grouping still preserves chronological order, and doesn't group days that are the same contingency if they are separated by another contingency.
 
+_If these next couple parts of the file organization system are confusing, see the section below on the Post Processing Pipeline first._
+
 The last folder is the date of data collection. 
 Before post processing, the folder will only contain .dat files. After processing, that folder will contain processed data as well the combined MATLAB .mat data files in the directory:
 
