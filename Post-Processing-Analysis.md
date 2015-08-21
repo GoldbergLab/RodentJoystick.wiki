@@ -1,7 +1,9 @@
 #Overview
 The sbRIO sends data via a network stream that is written as .dat files on a 1 ms time scale by Labview to the appropriate directory. The raw data is organized first by Box number and Mouse ID, and then by contingency/date. (Contingency refers to the training protocol in place - i.e., the required parameters the mouse must satisfy for its training to obtain a reward).
 
-#File Organization
+#Data Storage
+
+## File Organization (Raw Data)
 
 Each experiment is organized as follows:
 ```
@@ -43,6 +45,7 @@ expt_dir\Box_2\072515_1_50_100_-180_180\072515\*.dat
 ```
 Note that after grouping by contingency, each day is two levels down from the Box directory, not one. Secondly, contingency grouping still preserves chronological order, and doesn't group days that are the same contingency if they are separated by another contingency.
 
+## File Organization (Processed Data)
 _If these next couple sections describing the file organization system are confusing, see the section below on the Post Processing Pipeline first._
 
 The last folder is the date of data collection. 
@@ -59,6 +62,8 @@ expt_dir\Box_i\<startdate>_<contingencycode>\<date>\stats.mat
 ```
 are also in the directory now.
 
+## Automated Contingency Updates
+_This feature is currently not supported by our LabView code, though MATLAB computation already supports the filewriting procedure described below._
 Contingency information is accessible through the folder name, but to allow communication between MATLAB and Labview, we keep separate text files as well.
 Contingency information for each box is stored as follows:
 ```
