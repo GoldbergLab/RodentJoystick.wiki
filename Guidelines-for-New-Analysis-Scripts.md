@@ -35,11 +35,15 @@ elseif strcmp(plotname, 'Rewarded Hold Time Distribution')
 ```
 
 * **plot_all_days:** This file is where the actual plotting happens. Here you parse the given arguments and plot the function onto ax:
-Here's what's available within the block: 
+Here's the list of arguments available within the block for plotting: 
+`dirlist` :: list of directories to be plotted (conversion into jstructs/stats can be handled by calling load_jstructs or load_stats).
 
 `combineflag` :: 1/0 flag indicating whether the days should be combined.
 
-`dirlist` :: list of directories to be plotted (conversion into jstructs/stats can be handled by calling load_jstructs or load_stats).
+`normalize` :: 1/0 flag indicating whether the probability distribution should be normalized
+
+`smoothparam` :: (currently unsupported) value indicating size of frame for smoothing parameter.
+
 
 `arg1, arg2, arg3` :: arg1, arg2, arg3 are strings representing user input to the argument slots. The caller has to convert them to numbers if desired (using str2num). Be careful about attempting to convert argument slots that were not changed in load_arguments.
 
