@@ -44,15 +44,31 @@ computes all information required for the above distributions/plots (data only) 
 
 ###Trajectory Analysis
 **Dependencies:** requires stats structs to be saved in directories:
+* **getmaxcontlength:** returns the length of time that a specific trajectory stayed within some threshold, finding the maximum continuous length, if multiple segments satisfy this condition.
+* **js_touch_dist:** computes the recommended center hold threshold based on current data, and plots a distribution of the maximum hold times for all trajectories.
+* **multi_js_touch_dist:** runs js_touch_dist for multiple directories/days
+* **multipcolor_jstouch_dist:** generates a pcolor plot showing the progress in the js_touch_dist distribution over multiple days
+
+* **perform_sector_analysis:** computes a probability distribution describing the probability a trajectory covers the angle described as well as computing a target sector based on some reward rate
+* **multi_sector_analysis:** runs perform_sector_analysis for multiple days.
+
 * **trajectory_analysis:** bins trajectories by hold time and then computes percentiles of trajectory distance at each time point
 * **multi_trajectory_analysis:** calls trajectory_analysis of magnitude of several days on one set of plots
+* **multipcolor_trajectory_analysis:** generates a pcolor plot showing the progress in the median trajectory displacement over multiple days.
 
 ###Time Distributions
-**Dependencies:** requires stats structs to be saved in directories (future edits may change this to improve efficiency, requiring a separate struct containing raw data instead)
-* **hold_time_distr:** plots distribution of hold times using js onset to js offset as measure of hold times
+**Dependencies:** requires jstruct, stats structs to be saved in directories (future edits may change this to improve efficiency, requiring a separate struct containing raw data instead)
+* **hold_time_distr:** plots distribution of hold times of all trajectories using js onset to js offset as measure of hold times
 * **rewarded_time_distr:** plots distribution of rewarded hold times
-* **rewardrate_distr:** plots distribution of reward rate by time interval
-* **joystick_to_reward_distr:** plots distribution of joystick touch onset to reward distribution
+* **rewardrate_distr:** plots distribution of reward rate by hold time interval
+* **joystick_to_reward_distr:** plots distribution of joystick touch onset time to reward time
+* **get_rewardandht_distr:** generates/computes the data used by the 4 plots above.
+* **all_holdtimes_distr.m:** plots all four kinds of hold time distributions above onto a single figure.
+* **multipcolor_allht:** generates a pcolor plot using hold_time_distr to show the progress in learning hold times.
+
+* **generate_time_distr:** generates a histogram showing the activity of the mouse using nosepoke and reward timestamps.
+* **multi_time_distr:** runs generate_time_distr for multiple days
+
 
 #Post Processing GUI
 The post processing GUI (pp_gui) is a tool to visualize multiple plots and perform data analysis. It allows selection of multiple different days and allows selection of any combination of plots. The process for making a new function and adding support for it to the GUI is described on the page [Guidelines for New Analysis Scripts](https://github.com/GoldbergLab/RodentJoystick/wiki/Guidelines-for-New-Analysis-Scripts)
