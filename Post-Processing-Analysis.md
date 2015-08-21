@@ -88,7 +88,19 @@ Hold Threshold is actually Center Hold Threshold and Out Threshold is the same a
 
 
 #Post Processing Pipeline
-Raw .dat files in contingency-date folders _--combine_contingency-->_ data in date folders in contingency folders _--ppscript-->_   combined .mat files   _--xy_makestruct-->_   jstruct _--xy_getstats-->_ stats
+```
+Raw .dat files in contingency-date folders 
+--combine_contingency-->
+data in date folders in contingency folders 
+--ppscript-->
+combined .mat files 
+--xy_makestruct-->
+jstruct 
+--xy_getstats-->
+stats
+
+```
+
 * **combine_contingency**
 combine_contingency (x) moves all raw .dat files in the directory x to a new directory assuming x is in the format <date>_<contingency>/*.dat. 
 
