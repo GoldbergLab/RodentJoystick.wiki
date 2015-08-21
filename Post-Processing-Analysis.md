@@ -12,7 +12,7 @@ We use the following format for contingency codes
 ```
 <thresh>_<holdtime>_<centerholdthresh>_<minangle>_<maxangle>
 ```
-and the format `mmddyy` for dates.
+and the format `mmddyy` for dates. Here `thresh` refers to the outer threshold the mouse must move past and `centerholdthresh` is the inner threshold the mouse must keep the joystick inside for duration `holdtime`. `minangle` and `maxangle` define the sector that the mouse must move the joystick towards.
 Prior to post processing, data is organized as follows:
 ```
 expt_dir\Box_<i>\<startdate>_<contingencycode>\*.dat
