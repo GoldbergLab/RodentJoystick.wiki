@@ -83,7 +83,7 @@ Max Angle <number>
 ```
 
 Each item is separated by a space. MATLAB writes Box number as a double. 
-Hold Threshold is actually Center Hold Threshold and Out Threshold is the same as Threshold (the one that starts at 1 at the beginning of the training protocol). MATLAB parsing is much easier with the exact same number of words for each description. 
+Hold Threshold is actually Center Hold Threshold and Out Threshold is the same as Threshold (the one that starts at 1 at the beginning of the training protocol). (MATLAB parsing is easier with the exact same number of words for each description). 
 
 
 
