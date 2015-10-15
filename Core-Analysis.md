@@ -7,7 +7,7 @@ The sbRIO sends data via a network stream that is written as .dat files on a 1 m
 
 Each experiment is organized as follows:
 ```
-expt_dir\Box_<i>_<Mouse ID>\
+expt_dir\data\Box_<i>_<Mouse ID>\
 ```
 
 We use the following format for contingency codes
