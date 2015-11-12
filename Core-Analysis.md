@@ -24,24 +24,24 @@ They are in the format <framenumber>_Box_<i>_<Mouse ID>.dat. A single .dat file 
 
 One of the first steps in post processing is to combine multiple sequential days of the same contingency. After this is done, the organization looks like:
 ```
-expt_dir\Box_<i>\<startdate>_<contingencycode>\<date>\*.dat
+expt_dir\data\Box_<i>\<startdate>_<contingencycode>\<date>\*.dat
 ```
 The date <startdate> is the date the contingency began, and the second date folder is subgrouping of all .dat files by day.
 For example, suppose we have the following data from a few days:
 ```
-expt_dir\Box_2\072115_1_50_100_-180_180\*.dat
-expt_dir\Box_2\072215_1_50_100_-180_180\*.dat
-expt_dir\Box_2\072315_1_50_100_-180_180\*.dat
-expt_dir\Box_2\072415_1_80_100_-180_180\*.dat
-expt_dir\Box_2\072515_1_50_100_-180_180\*.dat
+expt_dir\data\Box_2\072115_1_50_100_-180_180\*.dat
+expt_dir\data\Box_2\072215_1_50_100_-180_180\*.dat
+expt_dir\data\Box_2\072315_1_50_100_-180_180\*.dat
+expt_dir\data\Box_2\072415_1_80_100_-180_180\*.dat
+expt_dir\data\Box_2\072515_1_50_100_-180_180\*.dat
 ```
 After the first step of combining contingency information, the organization will look like the following:
 ```
-expt_dir\Box_2\072115_1_50_100_-180_180\072115\*.dat
-expt_dir\Box_2\072115_1_50_100_-180_180\072215\*.dat
-expt_dir\Box_2\072115_1_50_100_-180_180\072315\*.dat
-expt_dir\Box_2\072415_1_80_100_-180_180\072415\*.dat
-expt_dir\Box_2\072515_1_50_100_-180_180\072515\*.dat
+expt_dir\data\Box_2\072115_1_50_100_-180_180\072115\*.dat
+expt_dir\data\Box_2\072115_1_50_100_-180_180\072215\*.dat
+expt_dir\data\Box_2\072115_1_50_100_-180_180\072315\*.dat
+expt_dir\data\Box_2\072415_1_80_100_-180_180\072415\*.dat
+expt_dir\data\Box_2\072515_1_50_100_-180_180\072515\*.dat
 ```
 Note that after grouping by contingency, each day is two levels down from the Box directory, not one. Secondly, contingency grouping still preserves chronological order, and doesn't group days that are the same contingency if they are separated by another contingency.
 
