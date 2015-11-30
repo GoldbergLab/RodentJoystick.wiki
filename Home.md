@@ -4,7 +4,7 @@ The lab's goal is to understand the neural mechanisms of motor learning, especia
 
 We built custom joysticks for the mice to use, which include a hall sensor for joystick position, capacitive touch sensors to detect when mice hold onto the joystick, and an IR beam sensor to detect when mice poke their noses into the pellet port. We took stock mouse boxes and machined them to accommodate our hardware. Real-time contingency detection code running on a National Instruments sbRIO 9636 sends a dispense signal to a pellet dispenser whenever a mouse meets the contingency. The 9636 unit also has a front end enabling users to change contingencies without recompiling code. The sbRIO also performs data acquisition, packaging joystick data including the dispense signals, and sending to a host PC.
 
-People involved with this experiment include PI [Jesse Goldberg](http://www.nbb.cornell.edu/goldberg/index.html), PhD candidate Teja Bollu, undergraduate students 
+People involved with this experiment include PI [Jesse Goldberg](http://www.nbb.cornell.edu/goldberg/index.html), PhD candidate [Teja Bollu](http://www.nbb.cornell.edu/goldberg/people.html), undergraduate students 
 [Raghav Subramaniam](http://www.nbb.cornell.edu/goldberg/people.html) ('15), 
 [Nitin Shyamkumar](https://github.com/nitinshyamk) ('17), 
 [Nikil Prasad](http://www.nbb.cornell.edu/goldberg/people.html) ('17), 
