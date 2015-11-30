@@ -17,4 +17,4 @@ These three tasks run in the main loop of the FPGA code. Each box has its own pe
 The FPGA code's front panel displays the incoming sensor data and the outgoing pellet dispenser data for each mouse box. It also contains controls for setting contingencies, calibrating the joysticks, and automated pellet dispensal, through which pellets can be dispensed randomly, according to a Poisson distribution. It's important to note that the FPGA cannot generate random numbers itself, so we get them from the RT code via DMA.
 
 Here are some screenshots of the code:
-
+[[images/fpga_main_1.png]]
