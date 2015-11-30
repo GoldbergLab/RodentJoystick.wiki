@@ -48,7 +48,7 @@ Here's the list of arguments available within the block for plotting:
 `smoothparam` :: (currently unsupported) value indicating size of frame for smoothing parameter.
 
 
-`arg1, arg2, arg3` :: arg1, arg2, arg3 are strings representing user input to the argument slots. The caller has to convert them to numbers if desired (using str2num). Be careful about attempting to convert argument slots that were not changed in load_arguments.
+`arg1, arg2, arg3` :: arg1, arg2, arg3 are strings representing user input to the argument slots. The caller has to convert them to numbers if desired (using str2num). Do not convert argument slots that were not changed in load_arguments.
 
 `axes(axnum)` :: this is the available axes for the function to plot on. While technically one can plot on multiple axes using this method, be careful since this can mess up orderings/plotting.
 Like before, it is important that the string to be matched to is the exact same as the ones entered in load_arguments and populate_function_list.
