@@ -18,3 +18,4 @@ The FPGA code's front panel displays the incoming sensor data and the outgoing p
 
 Here are some screenshots of the code:
 [[images/fpga_main_2.png]]
+[[images/fpga_cont_det.png]]
