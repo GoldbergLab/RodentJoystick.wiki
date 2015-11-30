@@ -23,3 +23,9 @@ Contingency detection: takes in raw X, Y voltages and combines with calibration 
 [[images/fpga_cont_det.png]]
 
 ## RT Code
+
+The RT code serves mainly to route data between the FPGA and the host PC. It takes the fixed point data from the FPGA, converts it into double, and sends it to the host PC via network streams. It also generates the random numbers necessary for automated pellet dispensing.
+
+[[images/rt_main_1.png]]
+[[images/rt_main_2.png]]
+[[images/rt_main_3.png]]
