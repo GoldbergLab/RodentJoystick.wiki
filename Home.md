@@ -6,7 +6,7 @@ We built custom joysticks for the mice to use, which include a hall sensor for j
 
 This wiki contains both the hardware and software documentation for the project.
 
-People involved with this experiment include PI Jesse Goldberg, graduate student Teja Bollu, and undergraduate students Raghav Subramaniam ('15), Nitin Shyamkumar ('17), Nikil Prasad ('17), and lab technician Jackson Walker ('15).
+People involved with this experiment include PI Jesse Goldberg, graduate student Teja Bollu, and undergraduate students Raghav Subramaniam ('15), [Nitin Shyamkumar](https://github.com/nitinshyamk) ('17), Nikil Prasad ('17), and lab technician Jackson Walker ('15).
 ###[Experiment Architecture](https://github.com/GoldbergLab/RodentJoystick/wiki/Experiment-Architecture-and-Hardware)
 ###[Building a Joystick](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit)
 ###[Core Analysis](https://github.com/GoldbergLab/RodentJoystick/wiki/Core-Analysis)
