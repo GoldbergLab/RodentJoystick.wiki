@@ -35,4 +35,4 @@ The RT code serves mainly to route data between the FPGA and the host PC. It tak
 The PC code conditionally saves data to disk.
 Data is broken up by seconds. A second s is saved to disk if either s-1, s, or s+1, contain a nosepoke that went on. The user specifies a base directory, and the program saves data to:
 `base directory\box number\datecont\filename.dat`
-where the filename includes the time (to the nearest second) corresponding to the second of data that is saved. For more information, see the section Core Analysis
+where the filename includes the time (to the nearest second) corresponding to the second of data that is saved. For more information, see the section [Core Analysis](https://github.com/GoldbergLab/RodentJoystick/wiki/Core-Analysis)
