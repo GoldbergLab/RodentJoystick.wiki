@@ -18,6 +18,11 @@ Next, we have to attach leads to the touch sensing elements. To do this, take tw
 
 [[images/capacitive_ball.jpg]]
 
+Now, test the connections. The exposed end of each wire should have an electrical connection with the ball. Use a DMM. If the connections are good, go ahead and cut off the stripped ends of the wires. We have to prepare another one of these touch sensing elements, as both the joystick shaft and the post require one, so repeat this process.
+
+Now, we need to complete the joystick shaft and the post. Take one of the prepared touch sensing elements, feed its wires into the end of the two-inch .072" hollow rod furthest from the hole in its side, and then pull the wires through the hole using forceps. Cover the touch sensing element's axle with a generous amount of epoxy. The touch sensing element will be pulled into the end of the the hollow rod. Put some epoxy into this end, then pull the touch sensing element into the hollow rod. Make sure there is no electrical contact between the touch sensing element and the hollow rod. Wait for the epoxy to dry and verify this using a DMM. Once again, strip the ends of the wires. The result is shown below.
+
+[[images/assembled_electrode.jpg]]
 
 ## Gimbal Chassis Assembly
 
