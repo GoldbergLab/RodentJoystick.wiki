@@ -4,7 +4,10 @@
 ## Hall Sensor Base PCB
 
 ## Joystick Touch Electrode and Post
+Next, we need to make the shaft of the joystick and the post.
 
+First, we need to cut the .072" hollow rod. Using a dremel with a blade bit, cut out a two-inch piece of the rod. Next, using the dremel with a drill bit, make a hole through one side of the rod about half an inch from its end. This will be used for the joystick shaft. The result should look like the image below.
+[[images/plain_js_shaft.jpg]]
 ## Gimbal Chassis Assembly
 
 ## Joystick PCB
@@ -24,7 +27,7 @@ The joystick is complete.
 
 
 https://sites.google.com/a/cornell.edu/goldberg-js/
-# Sensors and Joystick Board
+
 # Calibration
 1. Set the Radius Voltage to 1 and both centers to 0.
 2. Set the X and Y centers by leaving the joystick untouched, then recording the X and Y positions. Divide these by 100, and set them to the centers respectively. This is the raw sensor information.
