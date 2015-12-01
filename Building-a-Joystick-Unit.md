@@ -1,4 +1,28 @@
 # Construction of Joystick
+## Components
+
+## Hall Sensor Base PCB
+
+## Joystick Touch Electrode and Post
+
+## Gimbal Chassis Assembly
+
+## Joystick PCB
+
+## Wiring
+
+## Final Assembly
+The first thing to do is to test the joystick. Carefully connect the DB15 port on the joystick housing to the male end of a male-to-female VGA cable. Connect the other end of the cable to one of the ports of a finished routing board. Connect the routing board to an sbRIO running the contingency detection code. Check that the joystick's x, y, touch 1, touch 2, and nose poke indicators are behaving as they're supposed to. If everything works, we can continue with the final assembly of the joystick.
+
+Push a housing screw up through one of the holes in a corner of the base of the joystick housing. Place a spacer around the screw and push it down against the surface of the base of the joystick housing. Repeat this with all 4 corners. Now, we need to drill holes in the top of the joystick housing so that we can physically attach the joystick PCB to it. [describe this better tomorrow]. Push a 6-32 screw out through each drilled hole and fasten it in place with a nut. Next, hold the top of the joystick housing so that the sides that you drilled are facing you. Push the 1/4"-20 screw out through the hole in the left side of the joystick housing. Fasten it in place with a nut.
+
+Next, place the top of the joystick housing onto the base of the joystick housing. Tighten the screws in the base of the joystick housing. Now, place a spacer and a washer onto each of the small screws coming out of the top of the joystick housing. Position the joystick PCB such that the screws come out its holes. Fasten the board in place with a set of the 6-32 nuts.
+
+Finally, use dental acrylic to affix the joystick umbrella around the joystick shaft. Position the umbrella just high enough so that the joystick maintains a full range of motion.
+
+The joystick is complete.
+
+
 https://sites.google.com/a/cornell.edu/goldberg-js/
 # Sensors and Joystick Board
 # Calibration
