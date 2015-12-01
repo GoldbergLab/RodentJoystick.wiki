@@ -24,6 +24,10 @@ Now, we need to complete the joystick shaft and the post. Take one of the prepar
 
 [[images/assembled_electrode.jpg]]
 
+Now, take the other prepared touch sensing element, feed its wires into one end of the half-inch .072" hollow rod. Apply epoxy to the touch sensing element and the hollow rod, as above. Pull the touch sensing element into the hollow rod, make sure there is no electrical contact, and strip the ends of the Omnetics wires. The result is shown below.
+
+[[images/assembled_post.jpg]]
+
 ## Gimbal Chassis Assembly
 
 ## Joystick PCB
