@@ -17,4 +17,25 @@ These three tasks run in the main loop of the FPGA code. Each box has its own pe
 The FPGA code's front panel displays the incoming sensor data and the outgoing pellet dispenser data for each mouse box. It also contains controls for setting contingencies, calibrating the joysticks, and automated pellet dispensal, through which pellets can be dispensed randomly, according to a Poisson distribution. It's important to note that the FPGA cannot generate random numbers itself, so we get them from the RT code via DMA.
 
 Here are some screenshots of the code:
-[[images/fpga_main_1.png]]
+[[images/fpga_main_2.png]]
+
+Contingency detection: takes in raw X, Y voltages and combines with calibration info to give adjusted X-Y readings and compute other information necessary for calculation.
+[[images/fpga_cont_det.png]]
+
+## RT Code
+
+The RT code serves mainly to route data between the FPGA and the host PC. It takes the fixed point data from the FPGA, converts it into double, and sends it to the host PC via network streams. It also generates the random numbers necessary for automated pellet dispensing.
+
+[[images/rt_main_1.png]]
+[[images/rt_main_2.png]]
+[[images/rt_main_3.png]]
+
+## PC Code
+
+The PC code conditionally saves data to disk.
+Data is broken up by seconds. A second s is saved to disk if either s-1, s, or s+1, contain a nosepoke that went on. The user specifies a base directory, and the program saves data to:
+`base directory\box number\datecont\filename.dat`
+where the filename includes the time (to the nearest second) corresponding to the second of data that is saved. For more information, see the section [Core Analysis](https://github.com/GoldbergLab/RodentJoystick/wiki/Core-Analysis)
+A common source of failure is that the writer IP address is not correctly set (See below).
+[[images/pc_main_1.png]]
+[[images/pc_main_2.png]]
