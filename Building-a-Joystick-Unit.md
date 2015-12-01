@@ -35,6 +35,26 @@ Start with the set of 3D-printed gimbal parts and the 3D-printed gimbal assembly
 
 [[images/gimbal_assembly_parts.jpg]]
 
+The smaller holes in the base and the y-gimbal need to be enlarged. Use a drill with a 1/8" bit to do this.
+
+Next, we need to prepare the ball bearings. Cut four 3/16" lengths of the 1/8" stainless steel hollow rod. Sand the ends and taper them slightly so that they can be pushed into the holes in the ball bearings. Next, push each length of hollow rod into a ball bearing. You may need a hammer to do this. One result is shown below.
+
+[[images/completed_bearing.jpg]]
+
+Position the x-gimbal around the base. Push ball bearings in through two opposite holes in the x-gimbal such that their hollow rods fit into the drilled holes in the base. Use pliers to ensure that the ball bearings remain fixed in place. The x-gimbal should move smoothly. Next, position the y-gimbal around the x-gimbal, perpendicular to the base. Push ball bearings out through the remaining holes in the x-gimbal such that their hollow rods fit into the drilled holes in the y-gimbal. Use pliers to ensure that the ball bearings remain fixed in place. The y-gimbal should move smoothly. At this point, make sure there is no "give" between the three gimbal assembly parts. Apply a very small amount of super glue to the gap between the outsides of the hollow rods pushed through the drilled holes in the y-gimbal and the inside of those holes. Allow the glue to dry. The result should look like the image shown below.
+
+[[images/completed_chassis.jpg]]
+
+Use super glue to attach magnets to the two holes in the top and bottom of the y-gimbal. Apply some magnetic shielding to the inside of the bottom of the y-gimbal, above the magnet.
+
+Next, the wired and populated Hall sensor base PCB must be added to the gimbal assembly. Guide the three wires coming from X1 through one of the holes in the base, through the hollow rod, and out. Guide the three wires coming from X2 through the other hole in the base, through the hollow rod, and out. Next, apply super glue to the raised lip of the center of the base and position the Hall sensor base PCB such that the Hall sensor is centered with the gimbal assembly. Push the PCB into the glue and let it dry.
+
+Position the gimbal assembly base within the base of the joystick housing such that the ends of the "arms" of the gimbal assembly base reach the edges of the base of the joystick housing. Apply dots of super glue to the undersides of the "arms," press down the gimbal assembly base, and let the glue dry. Using another dot of super glue, attach the last magnet to the circular hole in the gimbal assembly base. Using two dots of super glue, stick the "feet" of the gimbal assembly into the square holes in the gimbal assembly base. Add two or three more magnets under the magnet at the top of the y-gimbal. This will help increase the SNR of the Hall sensor.
+
+Now, we have completed the joystick shaft, the post, and the gimbal assembly. These three components are shown below.
+
+[[images/completed_js_assembly.jpg]]
+
 
 ## Joystick PCB
 
