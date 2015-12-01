@@ -1,4 +1,7 @@
 # Construction of Joystick
+* [Components](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit/Components)
+* [Hall Sensor Base PCB](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit/HallSensorBasePCB)
+
 ## Components
 
 ## Hall Sensor Base PCB
