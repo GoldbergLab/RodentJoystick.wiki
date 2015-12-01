@@ -29,6 +29,12 @@ Now, take the other prepared touch sensing element, feed its wires into one end 
 [[images/assembled_post.jpg]]
 
 ## Gimbal Chassis Assembly
+The gimbal assembly allows the joystick to be moved in both the x- and y-directions.
+
+Start with the set of 3D-printed gimbal parts and the 3D-printed gimbal assembly baseplate, shown below. From top to bottom, these are: the gimbal assembly baseplate, the base, the x-gimbal, and the y-gimbal.
+
+[[images/gimbal_assembly_parts.jpg]]
+
 
 ## Joystick PCB
 
