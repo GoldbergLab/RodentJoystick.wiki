@@ -1,6 +1,6 @@
 # Construction of Joystick
 * [Components](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit#Components)
-* [Hall Sensor Base PCB](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit#Hall-Sensor-Base-PCB)
+* [Hall Sensor Base PCB](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit#hall-sensor-base-pcb)
 * [Joystick Touch Electrode and Post](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit#Joystick-Touch-Electrode-and-Post)
 * [Gimbal Chassis Assembly](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit#Gimbal-Chassis-Assembly)
 * [Final Assembly](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit#Final-Assembly)
