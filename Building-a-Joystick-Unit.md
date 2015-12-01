@@ -7,7 +7,18 @@
 Next, we need to make the shaft of the joystick and the post.
 
 First, we need to cut the .072" hollow rod. Using a dremel with a blade bit, cut out a two-inch piece of the rod. Next, using the dremel with a drill bit, make a hole through one side of the rod about half an inch from its end. This will be used for the joystick shaft. The result should look like the image below.
+
 [[images/plain_js_shaft.jpg]]
+
+Next, cut a half-inch piece of the hollow rod. This will be used for the post.
+
+Next, machine two touch sensing element using the schematic below. Use a 1/4" length of the .032" hollow rod and a 1/8" diameter ball for each.
+
+Next, we have to attach leads to the touch sensing elements. To do this, take two PVC-coated wires, strip the ends, take one end of each wire, and twist them together. Next, clamp a touch sensing element in place, fill its axle with silver paint, cover the twisted-together Omnetics wires with silver paint, and feed the twisted-together wires into the axle. Let the silver paint dry. Next, take a small amount of epoxy and cover the silver paint with it. Let this dry as well. The result should look like the image below.
+
+[[images/capacitive_ball.jpg]]
+
+
 ## Gimbal Chassis Assembly
 
 ## Joystick PCB
