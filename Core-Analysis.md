@@ -26,7 +26,7 @@ One of the first steps in post processing is to combine multiple sequential days
 ```
 expt_dir\data\Box_<i>\<startdate>_<contingencycode>\<date>\*.dat
 ```
-The date <startdate> is the date the contingency began, and the second date folder is subgrouping of all .dat files by day.
+The date `<startdate>` is the date the contingency began, and the second date folder is subgrouping of all .dat files by day.
 For example, suppose we have the following data from a few days:
 ```
 expt_dir\data\Box_2\072115_1_50_100_-180_180\*.dat
