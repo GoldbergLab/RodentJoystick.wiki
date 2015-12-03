@@ -16,7 +16,8 @@ Currently, the GUI supports automatic contingency updates. This is what the auto
 
 #auto_anlys_gui Design and Documentation
 There are several supporting functions/scripts, most in the Automation Folder:
-*auto_anlys_gui.m (main gui)
+*`auto_anlys_gui.m` (main gui).
+
 *`directories_to_do` identifies all data directories that need post processing in the data folder
 *`scheduled_analysis`
 *init_automated_analysis
