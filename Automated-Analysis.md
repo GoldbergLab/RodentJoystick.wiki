@@ -15,3 +15,11 @@ Currently, the GUI supports automatic contingency updates. This is what the auto
 * **H:** Automated Post Processing Control - Enter a time (in 24 hr format, colon separated), and hit start. Automated post processing will be run at that time every 24 hours. Note that once a time is entered, it is not sufficient to simply change the time in the text box. You must stop and restart the analysis timer to change the timing.
 
 #auto_anlys_gui Design and Documentation
+There are several supporting functions/scripts, most in the Automation Folder:
+*auto_anlys_gui.m (main gui)
+*`directories_to_do` identifies all data directories that need post processing in the data folder
+*`scheduled_analysis`
+*init_automated_analysis
+*matlabmailcpy
+*update_all_boxes_anlys_gui
+*recommend_contingencies
