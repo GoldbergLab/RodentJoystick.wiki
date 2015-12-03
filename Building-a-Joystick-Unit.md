@@ -92,9 +92,8 @@ The joystick is complete.
 https://sites.google.com/a/cornell.edu/goldberg-js/
 
 # Calibration
-Recommended to use calib_gui to make the process easier. See calib_gui's help button to get more information.
-1.Ensure the joystick is perpendicular from all angles to the bottom of the box. This is to preserve a uniform range of motion.
-2.Set the Radius Voltage to 1 and both centers to 0. 
+1. Ensure the joystick is perpendicular from all angles to the bottom of the box. This is to preserve a uniform range of motion.
+2. Set the Radius Voltage to 1 and both centers to 0. 
 3. Recording the X and Y positions when the joystick is completely free and untouched. Divide these by 100 to get the raw voltage offsets, and set the centers in LabVIEW to these recorded positions.
 4. Move the joystick in a circle, and trigger the nosepoke to record data. Using calib_gui, select the appropriate portion of the data. calib_gui will automatically fit a circle and determine the position of the machined circle's center relative to the joystick. 
 5. Adjust the joystick position using the micromanipulator.
