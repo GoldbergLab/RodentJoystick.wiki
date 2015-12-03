@@ -101,9 +101,3 @@ Recommended to use calib_gui to make the process easier. See calib_gui's help bu
 5. Adjust the joystick position using the micromanipulator.
 6. Repeat steps 4-5 until the joystick is centered.
 7. Once the joystick is centered, lock the micromanipulator to prevent further movement.
-
-#sbRIO Setup
-1. If sbRIO is not being recognized, connect to main router.
-2. Run NI Network Browser (from IE) and wait until available.
-3. Launch NI Max to configure sbRIO software if needed. Make sure to add Network Stream and Web Access packages in addition to the default NI software components.
-4. Once software is added, you can connect to the computer.
