@@ -75,6 +75,7 @@ Cut the PVC-coated wires coming from the Hall sensor base PCB 3.5" long. Cut the
 
 [[images/ir_wire.png]]
 [[images/js_wire.png]]
+[[images/post_wire.png]]
 
 ## Final Assembly
 The first thing to do is to test the joystick. Carefully connect the DB15 port on the joystick housing to the male end of a male-to-female VGA cable. Connect the other end of the cable to one of the ports of a finished routing board. Connect the routing board to an sbRIO running the contingency detection code. Check that the joystick's x, y, touch 1, touch 2, and nose poke indicators are behaving as they're supposed to. If everything works, we can continue with the final assembly of the joystick.
