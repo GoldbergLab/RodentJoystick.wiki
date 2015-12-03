@@ -19,7 +19,7 @@ There are several supporting functions/scripts, most in the Automation Folder:
 * `auto_anlys_gui.m` (main gui).
 * `directories_to_do` identifies all data directories that need post processing in the data folder.
 * `scheduled_analysis` performs a suite of functions related to automated post processing. Besides immediate post processing, this function also handles log writes, and supports email notifications.
-*`init_automated_analysis` returns a matlab timer object that periodically executes scheduled analysis.
-*matlabmailcpy
-*update_all_boxes_anlys_gui
-*recommend_contingencies
+* `init_automated_analysis` returns a matlab timer object that periodically executes scheduled analysis.
+* `matlabmailcpy` is a copy of the mail notification system. to use, this should be copied to an outside folder, renamed matlabmail, and then passwords can be added.
+* `update_all_boxes_anlys_gui` is called to update the information on the **G** panels
+* `recommend_contingencies` is called to update the recommendations and handles some of the logic. Currently only the inner threshold recommendation is nontrivial (uses js_touch_dist). This file should be changed to add support for computing other features.
