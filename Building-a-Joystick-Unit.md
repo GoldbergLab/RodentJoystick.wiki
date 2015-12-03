@@ -67,6 +67,14 @@ Now, we have completed the joystick shaft, the post, and the gimbal assembly. Th
 ## Joystick PCB
 
 ## Wiring
+Next, the various electronic components of the joystick have to be wired together. These components are the Hall sensor base PCB, the joystick shaft, the post, an IR beam sensor, an RJ45 female port for the pellet dispenser, and the joystick PCB. Several wiring diagrams are shown below.
+
+The dark gray lettered "wires" represent PVC-coated wires. The colored numbered "wires" represent stranded wires.
+
+Cut the PVC-coated wires coming from the Hall sensor base PCB 3.5" long. Cut the PVC-coated wires going to the post about 6" long. The PVC-coated wires should come out of the "bottom" of the joystick PCB. The stranded wires going to the IR beam sensor should be kept long, and the stranded wires going to the RJ45 port should be kept short. These wires should come out of the "top" of the joystick PCB.
+
+[[images/ir_wire.png]]
+[[images/js_wire.png]]
 
 ## Final Assembly
 The first thing to do is to test the joystick. Carefully connect the DB15 port on the joystick housing to the male end of a male-to-female VGA cable. Connect the other end of the cable to one of the ports of a finished routing board. Connect the routing board to an sbRIO running the contingency detection code. Check that the joystick's x, y, touch 1, touch 2, and nose poke indicators are behaving as they're supposed to. If everything works, we can continue with the final assembly of the joystick.
