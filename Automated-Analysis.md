@@ -13,3 +13,5 @@ Currently, the GUI supports automatic contingency updates. This is what the auto
 * **F:** This feature (by default) ensures that if a mouse received an unsually low pellet count, the recommended contingency will be the same, even if performance suggests a more difficult task. 
 * **G:** Panel displaying mouse performance, current contingency, and suggested changes.
 * **H:** Automated Post Processing Control - Enter a time (in 24 hr format, colon separated), and hit start. Automated post processing will be run at that time every 24 hours. Note that once a time is entered, it is not sufficient to simply change the time in the text box. You must stop and restart the analysis timer to change the timing.
+
+#auto_anlys_gui Design and Documentation
