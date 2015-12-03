@@ -1,5 +1,5 @@
 #Automated Analysis Organization
-All automated analysis is run through the auto_anlys_gui application, which handles multiple aspects of the automated analysis, including post processing, writing logs, and displaying/suggesting training contingency information.
+All automated analysis is run through the auto_anlys_gui application, which handles multiple aspects of the automated analysis, including post processing, writing logs, displaying mouse performance, and recommending contingency updates.
 
 #How to Use auto_anlys_gui
 
