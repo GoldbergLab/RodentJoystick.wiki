@@ -63,7 +63,7 @@ expt_dir\Box_i\<startdate>_<contingencycode>\<date>\stats.mat
 are also in the directory now.
 
 ## Automated Contingency Updates
-_This feature is currently not supported by our LabView code, though MATLAB computation already supports the filewriting procedure described below._
+_This feature is currently not supported by our LabView code, though the MATLAB component supports the filewriting procedure described below._
 Contingency information is accessible through the folder name, but to allow communication between MATLAB and Labview, we keep separate text files as well.
 Contingency information for each box is stored as follows:
 ```
