@@ -6,9 +6,10 @@ We built custom joysticks for the mice to use, which include a hall sensor for j
 
 People involved with this experiment include PI [Jesse Goldberg](http://www.nbb.cornell.edu/goldberg/index.html), PhD candidate [Teja Bollu](http://www.nbb.cornell.edu/goldberg/people.html), undergraduate students 
 [Raghav Subramaniam](http://www.nbb.cornell.edu/goldberg/people.html) ('15), 
-[Nitin Shyamkumar](https://github.com/nitinshyamk) ('17), 
+[Tori Ricelli](http://www.nbb.cornell.edu/goldberg/people.html) ('16),
+[Nitin Shyamkumar](https://www.linkedin.com/in/nitinshyamkumar) ('17), 
 [Nikil Prasad](http://www.nbb.cornell.edu/goldberg/people.html) ('17), 
-and lab technician Jackson Walker ('15).
+and lab technician [Jackson Walker](http://www.nbb.cornell.edu/goldberg/people.html) ('15).
 ###[Experiment Architecture](https://github.com/GoldbergLab/RodentJoystick/wiki/Experiment-Architecture-and-Hardware)
 ###[Building a Joystick](https://github.com/GoldbergLab/RodentJoystick/wiki/Building-a-Joystick-Unit)
 ###[Core Analysis](https://github.com/GoldbergLab/RodentJoystick/wiki/Core-Analysis)
