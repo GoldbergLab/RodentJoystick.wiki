@@ -5,7 +5,9 @@ We are interested in the neural basis for learning and execution of goal-directe
 Here we describe the system, and give specific instructions for the construction of the joystick, behavior boxes and the software pipeline to acquire and analyse the high volume of behavioral data.
 
 People involved with this experiment include: 
+
 PI [Jesse Goldberg](http://www.nbb.cornell.edu/goldberg/index.html), 
+
 PhD candidate [Teja Bollu](http://www.nbb.cornell.edu/goldberg/people.html), 
 
 undergraduate students 
