@@ -4,7 +4,7 @@ We are interested in the neural basis for learning and execution of goal-directe
 
 Specifically, using fully automated training and closed-loop optogenetics in joystick-endowed homecages, we can train freely moving mice in a direction-specific center-out reach task while inactivating different brain regions and projections.
 
-In this wiki we describe the system, and give specific instructions for the construction of the joystick, behavior boxes and the software pipeline to acquire and analyse the high volume of behavioral data.
+In this wiki we describe the system, and give specific instructions for the construction of the joystick, behavior boxes and the software pipeline to acquire and analyse the high volume of behavioral data. To build your own version of the behavioral system, please follow the instructions in the Side Bar, starting with "Build a Joystick".
 
 People involved with this experiment include: 
 
