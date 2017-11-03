@@ -3,6 +3,7 @@
 ## [Rack Mounted Behavior Box]
 ## [Rack Mounted Acquisition System (HW)]
 ## [Rack Mounted Acquisition System (SW)]
+## [Closed Loop Optogenetics]
 ## [Water Delivery System]
 ## [Set up the Behavioral System]
 ## [Standard Behavioral LabviewVIs]
