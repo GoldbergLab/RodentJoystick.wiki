@@ -7,7 +7,7 @@ Specifically,using fully automated training and closed-loop optogenetics in joys
 The instructions for building the Joystick, the Homecages and the real-time data acquisition and analysis systems are [here](version 0.2) This document will be regularly updated/revised. 
 
 Codebase maintained by:
-[Teja Bollu](http://www.nbb.cornell.edu/goldberg/people.html)
+[Teja Bollu](http://www.nbb.cornell.edu/goldberg/people.html),
 [Brian Kardon]()
 
 PI [Jesse Goldberg](http://www.nbb.cornell.edu/goldberg/index.html)
