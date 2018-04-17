@@ -6,6 +6,8 @@ Specifically,using fully automated training and closed-loop optogenetics in joys
 
 The instructions for building the Joystick, the Homecages and the real-time data acquisition and analysis systems are [here](https://github.com/GoldbergLab/RodentJoystick/blob/master/RodentJoystick-HardwareDesign/Instructions%20for%20Construction%20v0.3.pdf) This document will be regularly updated/revised. 
 
+Video Instructions are available on this youtube [playlist].
+
 Codebase maintained by:
 [Teja Bollu](http://www.nbb.cornell.edu/goldberg/people.html),
 [Brian Kardon]()
